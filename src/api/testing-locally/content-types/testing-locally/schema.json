@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "testing_locallies",
+  "info": {
+    "singularName": "testing-locally",
+    "pluralName": "testing-locallies",
+    "displayName": "testing-locally"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "admin": {
+      "type": "string"
+    },
+    "admintest": {
+      "type": "blocks"
+    }
+  }
+}
